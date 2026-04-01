@@ -2,86 +2,80 @@
 layout: cv
 title: Francisco Carvallo's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Francisco Carvallo
+CS student, Financial Advisor, Mining Technologist.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="car24098@byui.edu">car24098@byui.edu</a>
+| <a href="http://en.wikipedia.org/wiki/Francisco Carvallo">My wikipedia page</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Doing my best to achieve my professional goals
 
-### Specialized in
+### Hobbies
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Soccer, Sci-Fi movies, History.
 
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Data Analysis, Machine Learnig, AI, Scientific Computing.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`2024-Present`
+__BYU-Idaho.__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Computer Science Student
 
-- Sizar
+`2018 - 2019`
+__Guillermo Subercaseaux Institute, Chile__
 
-`1667 - death`
-__Trinity College, Cambridge__
+- Associate in Finance
 
-- Fellow
+`2014 - 2016`
+__UTFSM, Chile__
+
+- Mining and Metallurgy Technologist
 
 
 
 ## Awards
 
-`2012`
-President, *Royal Society*, London, UK
+`2025`
+Academic-Scholarship Award, *BYU-Idaho*, Idaho, US
 
-Associate, *French Academy of Science*, Paris, France
+`2014, 2015`
+Academic-Scholarship Award, *UTFSM*, Rancagua, Chile
 
 
 
-## Publications
+### Languages
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+`Native`
+Spanish 
 
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+`Proficient`
+English
 
 
 ## Occupation
 
-`1600`
-__Royal Mint__, London
+`2019-2020`
+__Metlife Chile__, Rancagua, Chile
 
-- Warden
-- Minted coins
+- Financial Advisory
+- Bank policy
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+`2017-2020`
+__Monticello Grand Casino__, Mostazal, Chile
 
+- VIP customer retention
+- Hospitality specialist
 
 
 <!-- ### Footer
